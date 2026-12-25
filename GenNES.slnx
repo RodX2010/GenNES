@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GenNES.vcxproj" Id="4e1ff461-24bd-4e96-9c4c-8a88831522c9" />
+</Solution>

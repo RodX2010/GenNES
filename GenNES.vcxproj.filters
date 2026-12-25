@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="GenNES.cpp" />
+    <ClCompile Include="Cartridge\Cartridge.cpp">
+      <Filter>Cartridge</Filter>
+    </ClCompile>
+    <ClCompile Include="Mapper\Mapper.cpp">
+      <Filter>Mapper</Filter>
+    </ClCompile>
+    <ClCompile Include="Bus\Bus.cpp">
+      <Filter>Bus</Filter>
+    </ClCompile>
+    <ClCompile Include="CPU\CPU6502.cpp">
+      <Filter>CPU</Filter>
+    </ClCompile>
+    <ClCompile Include="PPU\PPU2C02.cpp">
+      <Filter>PPU</Filter>
+    </ClCompile>
+    <ClCompile Include="APU\APU2A03.cpp">
+      <Filter>APU</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CPU">
+      <UniqueIdentifier>{b42e2b89-9f6c-43ba-9547-eab475b00a99}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Cartridge">
+      <UniqueIdentifier>{ee9bae3a-5504-4871-9c04-b3fab5d8211d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Mapper">
+      <UniqueIdentifier>{3e942629-4cf9-41fd-8336-54d2df450723}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Bus">
+      <UniqueIdentifier>{63f44cfc-106f-4f43-a578-53d275fa83fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="PPU">
+      <UniqueIdentifier>{414af197-fba3-4577-8496-d850eedd9992}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="APU">
+      <UniqueIdentifier>{ded955f2-d43c-46f4-895b-bdfe234ffea1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CPU\CPU6502.h">
+      <Filter>CPU</Filter>
+    </ClInclude>
+    <ClInclude Include="Cartridge\Cartridge.h">
+      <Filter>Cartridge</Filter>
+    </ClInclude>
+    <ClInclude Include="Mapper\Mapper.h">
+      <Filter>Mapper</Filter>
+    </ClInclude>
+    <ClInclude Include="Bus\Bus.h">
+      <Filter>Bus</Filter>
+    </ClInclude>
+    <ClInclude Include="PPU\PPU2C02.h">
+      <Filter>PPU</Filter>
+    </ClInclude>
+    <ClInclude Include="APU\APU2A03.h">
+      <Filter>APU</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="README.md" />
+  </ItemGroup>
+</Project>
