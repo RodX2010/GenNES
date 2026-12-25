@@ -21,23 +21,31 @@ might run.
 
 ## Controllers
 
-GenNES, at the moment, only supports keyboard, with the following key map:
+GenNES, supports keyboard and controllers with the following key map:
 
-| NES    | Keyboard (P1) |	 | NES    | Keyboard (P2) |
-|--------|---------------|	 |--------|---------------|
-| D-pad  |   Arrow keys  |	 | D-pad  |   WASD        |
-| A      |   X           |	 | A      |   K           |
-| B      |   Z           |	 | B      |   J           |
-| Start  |   Enter       |	 | Start  |   I           |
-| Select |   Right Shift |	 | Select |   U		      |
+| NES    | Keyboard (P1) |
+|--------|---------------|
+| D-pad  |   Arrow keys  |	
+| A      |   X           |	 
+| B      |   Z           |	 
+| Start  |   Enter       |	
+| Select |   Right Shift |
+
+| NES    | Keyboard (P2) |
+|--------|---------------|
+| D-pad  |   WASD        |
+| A      |   K           |
+| B      |   J           |
+| Start  |   I           |
+| Select |   U		         |
 
 | NES    | Controller           |
 |--------|----------------------|
-| D-pad  |   D-Pad/Analog		|
+| D-pad  |   D-Pad/Analog		     |
 | A      |   A (Xbox)           |
-| B      |   X (Xbox)			|
+| B      |   X (Xbox)			        |
 | Start  |   Start (Xbox)       |
-| Select |   Back (Xbox)	    |
+| Select |   Back (Xbox)	       |
 
 
 ## How to compile
