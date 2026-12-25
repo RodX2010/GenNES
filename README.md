@@ -2,7 +2,7 @@
 
 GenNES is a Nintendo Entertainment System (NES) emulator for Windows written in C++ and SDL.
 
-![GenNES running nestest](screenshot.png)
+![GenNES running nestest](https://github.com/RodX2010/GenNES/blob/master/Screenshot.png)
 
 ## Features
  
