@@ -62,6 +62,10 @@ For compiling, follow these steps:
 - PPU timing is scanline-based, so some raster effects may glitch.
 - No Save RAM and no PAL support.
 
+## AI Disclaimer
+
+- AI was used for CPU instructions and help with debugging.
+
 ## Legal information
 
 No games are included. Use ROMs you are legally entitled to use. This project is not affiliated with or endorsed by Nintendo.
